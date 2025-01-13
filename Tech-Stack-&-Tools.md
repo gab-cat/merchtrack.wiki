@@ -20,7 +20,7 @@
 - **Data Fetching**: Tanstack Query
   > Powerful data synchronization library for managing, caching, and updating server state.
 
-### Static Code Analysis
+## Static Code Analysis
 - **Datadog**
   > Comprehensive monitoring and analytics platform that includes code profiling and performance analysis.
 - **DeepScan**
