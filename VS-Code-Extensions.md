@@ -1,12 +1,12 @@
 > To enhance productivity and ensure code quality, install the following VS Code extensions:
 
-#### Required Extensions:
+## Required Extensions:
 - **ESLint**: For linting and enforcing code style.
 - **Prisma**: For Prisma ORM support and schema management.
 - **Tailwind Intellisense**: For Tailwind CSS autocompletion and suggestions.
 - **Prisma**: For enhanced Prisma schema editing and validation.
 
-#### Nice-to-Have Extensions:
+## Nice-to-Have Extensions:
 - **CodeScene**: For code quality and team performance insights.
 - **SonarQube**: For static code analysis and bug detection.
 - **Headwind**: For automatic Tailwind CSS class sorting.
