@@ -56,4 +56,19 @@
 - **Watchtower**
   > Automated Docker container base image updates.
 
+
+## Documentation
+For detailed information on the technologies used, refer to the official documentation:
+
+- **Next.js**: [Next.js Documentation](https://nextjs.org/docs)
+- **Prisma**: [Prisma Documentation](https://www.prisma.io/docs/)
+- **Docker**: [Docker Documentation](https://docs.docker.com/)
+- **Postgres**: [Postgres Documentation](https://www.postgresql.org/docs/)
+- **Clerk**: [Clerk Documentation](https://docs.clerk.dev/)
+- **Tailwind CSS**: [Tailwind CSS Documentation](https://tailwindcss.com/docs)
+- **Shadcn**: [Shadcn Documentation](https://shadcn.dev/docs)
+- **Zustand**: [Zustand Documentation](https://docs.pmnd.rs/zustand)
+- **Zod**: [Zod Documentation](https://zod.dev/)
+- **Tanstack Query**: [Tanstack Query Documentation](https://tanstack.com/query/v4/docs/overview)
+
 ---
