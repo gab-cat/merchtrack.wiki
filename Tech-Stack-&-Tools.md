@@ -40,7 +40,7 @@
 - **Datadog**
   > Full-stack observability platform for metrics, traces, and logs monitoring.
 
-### Infrastructure
+## Infrastructure
 - **AWS Lightsail VM Instance**
   > Simplified virtual private server hosting solution from AWS.
 - **AWS Lightsail Database**
