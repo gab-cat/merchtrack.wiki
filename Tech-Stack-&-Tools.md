@@ -1,4 +1,4 @@
-### Core Technologies
+## Core Technologies
 - **Frontend Framework**: Next.js
   > React-based framework for building full-stack web applications with server-side rendering and API routes.
 - **ORM**: Prisma
