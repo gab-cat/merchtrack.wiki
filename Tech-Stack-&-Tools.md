@@ -1,4 +1,4 @@
-## Core Technologies
+# Core Technologies
 - **Frontend Framework**: Next.js
   > React-based framework for building full-stack web applications with server-side rendering and API routes.
 - **ORM**: Prisma
@@ -34,7 +34,7 @@
 - **CodeScene**
   > Behavioral code analysis platform that detects technical debt and social patterns in codebases.
 
-### Monitoring and Error Tracking
+## Monitoring and Error Tracking
 - **Sentry**
   > Real-time error tracking and performance monitoring platform for applications.
 - **Datadog**
@@ -48,7 +48,7 @@
 - **Cloudflare**
   > CDN, DDoS protection, and DNS management service.
 
-### System Applications
+## System Applications
 - **Nginx Proxy Manager**
   > Web interface for managing Nginx proxy hosts with SSL.
 - **Dozzle**
@@ -57,7 +57,7 @@
   > Automated Docker container base image updates.
 
 
-## Documentation
+# Documentation
 For detailed information on the technologies used, refer to the official documentation:
 
 - **Next.js**: [Next.js Documentation](https://nextjs.org/docs)
