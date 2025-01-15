@@ -12,9 +12,21 @@ The MerchTrack Repository is a comprehensive solution designed for an e-commerce
   - Docker containerization
   - CI/CD pipeline implementation
 - [ ] Basic authentication system
+  - User registration
+  - User login
+  - Basic Permission and Roles
 - [ ] Database schema design and implementation
+  - ER diagram creation
+  - Table creation scripts
+  - Indexing and optimization
 - [ ] Basic UI components library
+  - Button components
+  - Form components
+  - Navigation components
 - [x] Development environment setup guide
+  - IDE configuration
+  - Linter and formatter setup
+  - Local server setup
 
 ## Phase 2: Core Features
 **Date: TBD**
