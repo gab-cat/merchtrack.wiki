@@ -8,25 +8,25 @@ The MerchTrack Repository is a comprehensive solution designed for an e-commerce
 > Setting up the essential infrastructure and development environment. This phase focuses on establishing a solid technical foundation for the application, ensuring scalability and maintainability from the start.
 
 - [x] Core infrastructure setup
-  - AWS Lightsail VM and Database configuration
-  - Docker containerization
-  - CI/CD pipeline implementation
+  - [x] AWS Lightsail VM and Database configuration
+  - [x] Docker containerization
+  - [x] CI/CD pipeline implementation
 - [ ] Basic authentication system
-  - User registration
-  - User login
-  - Basic Permission and Roles
+  - [ ] User registration
+  - [ ] User login
+  - [ ] Basic Permission and Roles
 - [ ] Database schema design and implementation
-  - ER diagram creation
-  - Table creation scripts
-  - Indexing and optimization
+  - [x] ER diagram creation
+  - [x] Table creation scripts
+  - [ ] Indexing and optimization
 - [ ] Basic UI components library
-  - Button components
-  - Form components
-  - Navigation components
+  - [ ] Button components
+  - [ ] Form components
+  - [ ] Navigation components
 - [x] Development environment setup guide
-  - IDE configuration
-  - Linter and formatter setup
-  - Local server setup
+  - [x] IDE configuration
+  - [x] Linter and formatter setup
+  - [x] Local server setup
 
 ## Phase 2: Core Features
 **Date: TBD**
