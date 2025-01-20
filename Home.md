@@ -24,7 +24,6 @@ The MerchTrack Repository is a comprehensive solution designed for an e-commerce
 #### Basic Authentication System
 - [x] User registration
   - [x] Registration form UI
-  - [ ] Backend API for user creation
   - [x] Email verification flow
 - [ ] User login
   - [x] Login form UI
