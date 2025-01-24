@@ -3,74 +3,76 @@ The MerchTrack Repository is a comprehensive solution designed for an e-commerce
 
 # Product Launch Milestones
 
-## Phase 1: Foundation 
-**Date: 3rd week of January**
-> Setting up the essential infrastructure and development environment. This phase focuses on establishing a solid technical foundation for the application, ensuring scalability and maintainability from the start.
+<details>
+  <summary>## Phase 1: Foundation</summary>
+  
+  **Date: 3rd week of January**
+  > Setting up the essential infrastructure and development environment. This phase focuses on establishing a solid technical foundation for the application, ensuring scalability and maintainability from the start.
 
-#### Core Infrastructure Setup
-- [x] AWS Lightsail VM and Database configuration
-  - [x] VM instance setup
-  - [x] Database instance setup (e.g., PostgreSQL)
-  - [x] Network and security group configuration
-- [x] Docker containerization
-  - [x] Dockerfile creation for backend and frontend
-  - [x] Docker Compose setup for local development
-  - [x] Container orchestration for deployment
-- [x] CI/CD pipeline implementation
-  - [x] GitHub Actions or Jenkins setup
-  - [x] Automated build and test workflows
-  - [x] Deployment to staging environment
+  #### Core Infrastructure Setup
+  - [x] AWS Lightsail VM and Database configuration
+    - [x] VM instance setup
+    - [x] Database instance setup (e.g., PostgreSQL)
+    - [x] Network and security group configuration
+  - [x] Docker containerization
+    - [x] Dockerfile creation for backend and frontend
+    - [x] Docker Compose setup for local development
+    - [x] Container orchestration for deployment
+  - [x] CI/CD pipeline implementation
+    - [x] GitHub Actions or Jenkins setup
+    - [x] Automated build and test workflows
+    - [x] Deployment to staging environment
 
-#### Basic Authentication System
-- [x] User registration
-  - [x] Registration form UI
-  - [x] Email verification flow
-- [ ] User login
-  - [x] Login form UI
-  - [x] Backend API for authentication
-  - [x] JWT token generation and validation
-- [ ] Basic Permission and Roles
-  - [ ] Role-based access control (RBAC) setup
-  - [ ] Admin, Manager, and User roles
-  - [ ] Middleware for role validation
+  #### Basic Authentication System
+  - [x] User registration
+    - [x] Registration form UI
+    - [x] Email verification flow
+  - [ ] User login
+    - [x] Login form UI
+    - [x] Backend API for authentication
+    - [x] JWT token generation and validation
+  - [x] Basic Permission and Roles
+    - [x] Role-based access control (RBAC) setup
+    - [x] Admin, Manager, and User roles
+    - [x] Middleware for role validation
 
-#### Database Schema Design and Implementation
-- [x] ER diagram creation
-  - [x] Identify entities and relationships
-  - [x] Define primary and foreign keys
-- [x] Table creation scripts
-  - [x] Users table
-  - [x] Orders table
-  - [x] Products table
-- [x] Indexing and optimization
-  - [x] Index creation for frequently queried fields
-  - [x] Query performance tuning
-  - [x] Database normalization
+  #### Database Schema Design and Implementation
+  - [x] ER diagram creation
+    - [x] Identify entities and relationships
+    - [x] Define primary and foreign keys
+  - [x] Table creation scripts
+    - [x] Users table
+    - [x] Orders table
+    - [x] Products table
+  - [x] Indexing and optimization
+    - [x] Index creation for frequently queried fields
+    - [x] Query performance tuning
+    - [x] Database normalization
 
-#### Basic UI Components Library
-- [x] Button components
-  - [x] Primary, secondary, and tertiary buttons
-  - [x] Hover and active states
-- [x] Form components
-  - [x] Input fields
-  - [x] Dropdowns and checkboxes
-  - [x] Validation and error handling
-- [x] Navigation components
-  - [x] Header and footer
-  - [x] Sidebar and breadcrumbs
-  - [x] Responsive design
+  #### Basic UI Components Library
+  - [x] Button components
+    - [x] Primary, secondary, and tertiary buttons
+    - [x] Hover and active states
+  - [x] Form components
+    - [x] Input fields
+    - [x] Dropdowns and checkboxes
+    - [x] Validation and error handling
+  - [x] Navigation components
+    - [x] Header and footer
+    - [x] Sidebar and breadcrumbs
+    - [x] Responsive design
 
-#### Development Environment Setup Guide
-- [x] IDE configuration
-  - [x] VS Code setup with recommended extensions
-  - [x] Debugging configuration
-- [x] Linter and formatter setup
-  - [x] ESLint and Prettier configuration
-  - [x] Pre-commit hooks
-- [x] Local server setup
-  - [x] Backend server setup
-  - [x] Frontend development server
-
+  #### Development Environment Setup Guide
+  - [x] IDE configuration
+    - [x] VS Code setup with recommended extensions
+    - [x] Debugging configuration
+  - [x] Linter and formatter setup
+    - [x] ESLint and Prettier configuration
+    - [x] Pre-commit hooks
+  - [x] Local server setup
+    - [x] Backend server setup
+    - [x] Frontend development server
+</details>
 
 ## Phase 2: Core Features
 **Date: TBD**
