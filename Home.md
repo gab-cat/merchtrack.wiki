@@ -4,7 +4,7 @@ The MerchTrack Repository is a comprehensive solution designed for an e-commerce
 # Product Launch Milestones
 
 <details>
-  <summary>## Phase 1: Foundation</summary>
+  <summary><b>Phase 1: Foundation (Finished)</b></summary>
   
   **Date: 3rd week of January**
   > Setting up the essential infrastructure and development environment. This phase focuses on establishing a solid technical foundation for the application, ensuring scalability and maintainability from the start.
